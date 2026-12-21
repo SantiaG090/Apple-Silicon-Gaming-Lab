@@ -121,3 +121,7 @@ optimization.
 ---
 
 *Exploring the limits of Apple Silicon, one project at a time.*
+
+## Shared Development Environment
+
+- [NXNative reproducibility reference](docs/nxnative-environment.md)

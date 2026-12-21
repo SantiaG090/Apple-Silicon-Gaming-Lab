@@ -21,7 +21,7 @@ reproducible engineering workflows.
 |---|---|---|
 | Super Mario Bros. Wonder | 🟢 Functional | [Repository](https://github.com/SantiaG090/Wonder-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Wonder-macOS-Build/releases/tag/v1.0.0) |
 | Pokémon Shining Pearl | 🟢 Functional | [Repository](https://github.com/SantiaG090/Pokemon-BDSP-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Pokemon-BDSP-macOS-Build/releases/tag/v1.0.0) |
-| Super Mario Galaxy | 🟢 Functional | Coming soon |
+| Super Mario Galaxy | 🟢 Functional | [Repository](https://github.com/SantiaG090/Galaxy-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Galaxy-macOS-Build/releases/tag/v1.0.0) |
 | Super Mario Galaxy 2 | 🟢 Functional | Coming soon |
 | Mario Kart 8 Deluxe | 🟢 Functional | Coming soon |
 

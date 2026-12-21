@@ -19,7 +19,7 @@ reproducible engineering workflows.
 
 | Project | Local testing | Repository |
 |---|---|---|
-| Super Mario Bros. Wonder | 🟢 Functional | Coming soon |
+| Super Mario Bros. Wonder | 🟢 Functional | [Repository](https://github.com/SantiaG090/Wonder-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Wonder-macOS-Build/releases/tag/v1.0.0) |
 | Pokémon Shining Pearl | 🟢 Functional | Coming soon |
 | Super Mario Galaxy | 🟢 Functional | Coming soon |
 | Super Mario Galaxy 2 | 🟢 Functional | Coming soon |

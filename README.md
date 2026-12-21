@@ -23,7 +23,7 @@ reproducible engineering workflows.
 | Pokémon Shining Pearl | 🟢 Functional | [Repository](https://github.com/SantiaG090/Pokemon-BDSP-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Pokemon-BDSP-macOS-Build/releases/tag/v1.0.0) |
 | Super Mario Galaxy | 🟢 Functional | [Repository](https://github.com/SantiaG090/Galaxy-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Galaxy-macOS-Build/releases/tag/v1.0.0) |
 | Super Mario Galaxy 2 | 🟢 Functional | [Repository](https://github.com/SantiaG090/Galaxy2-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Galaxy2-macOS-Build/releases/tag/v1.0.0) |
-| Mario Kart 8 Deluxe | 🟢 Functional | Coming soon |
+| Mario Kart 8 Deluxe | 🟢 Functional | [Repository](https://github.com/SantiaG090/Mario-Kart-8-Deluxe-macOS-Build) · [v1.0.0](https://github.com/SantiaG090/Mario-Kart-8-Deluxe-macOS-Build/releases/tag/v1.0.0) |
 
 ## 💻 Testing Environment
 
